@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce website</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="component/reusecomponent/navbar/navbar.css">
+  <link rel="stylesheet" href="/component/reusecomponent/navbar/footer.css">
+  <!-- <link rel="stylesheet" href="login/login.css"> -->
+  <link rel="stylesheet" href="/component/login/login.css">
+  <link rel="stylesheet" href="/component/Dashboard/Dashboard.css">
+</head>
+<body>
+  
+  <div id="navbar">
+    
+  </div>
+    <div class = "Body my-4">
+        <div class = "SlideShowBody ps-50 pe-20">
+           <!-- Slideshow Banner -->
+            <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../../assests/slideshow1.png"  class="d-block w-100" alt="Slide 1">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="../../assests/slideshow1.png" class="d-block w-100" alt="Slide 2">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="../../assests/slideshow1.png" class="d-block w-100" alt="Slide 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>  
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+        </div>
+        <div class = "ProductBody">
+        <div class="d-flex justify-content-between align-items-center my-4">
+           
+            <div class="d-flex align-items-center gap-2">
+                <div style="width: 8px; height: 30px; background: #DA3131; border-radius: 4px;"></div>
+                <span class="text-danger fw-bold small">Our Products</span>
+            </div>
+
+            <!-- Right side: carousel controls -->
+            <div class="d-flex gap-3">
+                <button class="btn btn-light rounded-circle shadow-sm" style="width: 38px; height: 38px;">
+                <i class="bi bi-arrow-left"></i>
+                </button>
+                <button class="btn btn-light rounded-circle shadow-sm" style="width: 38px; height: 38px;">
+                <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-2">
+            <h2 class="fw-bold">Explore Our Product</h2>
+        </div>
+
+         <div class = "container py-4">
+            <div class = "row g-4" id="productGrid">
+
+            </div>
+         </div>
+          
+        </div>
+        <div class = "servicebody"></div>
+    </div>
+
+  
+  
+  
+  <div id="footer">
+    
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="Dashboard.js"></script>
+</body>
+</html>

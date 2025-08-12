@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "img": "/assests/card1.png",
+    "name": "Breed Dry Dog Food",
+    "price": "100",
+    "reviews": 95,
+    "rating":3
+  },
+  {
+    "id": 2,
+    "img": "/assests/card2.png",
+    "name": "CANON EOS DSLR CAMERA",
+    "price": "360",
+    "reviews": 95,
+    "rating":4
+  },
+  {
+    "id": 3,
+    "img": "/assests/card3.png",
+    "name": "ASUS FHD Gaming Laptop",
+    "price": "700",
+    "reviews": 95,
+    "rating":5
+  },
+  {
+    "id": 4,
+    "img": "/assests/card4.png",
+    "name": "Curology Product Set",
+    "price": "500",
+    "reviews": 95,
+    "rating":4
+  },
+  {
+    "id": 5,
+    "img": "/assests/card5.png",
+    "name": "Kids Electric Car",
+    "price": "960",
+    "reviews": 95,
+    "color":"#FB1314",
+    "rating":5
+  },
+  {
+    "id": 6,
+    "img": "/assests/card6.png",
+    "name": "Jr. Zoom Soccer Cleats",
+    "price": "1160",
+    "reviews": 95,
+    "color":"#EEFF61",
+     "rating":5
+  },
+  {
+    "id": 7,
+    "img": "/assests/card7.png",
+    "name": "GP11 Shooter USB Gamepad",
+    "price": "660",
+    "reviews": 95,
+    "color":"#000000",
+    "rating":4.5
+  },
+  {
+    "id": 8,
+    "img": "/assests/card8.png",
+    "name": "Quilted Satin Jacket",
+    "price": "660",
+    "reviews": 95,
+    "color":"#184A48",
+    "rating":4.5
+  }
+]

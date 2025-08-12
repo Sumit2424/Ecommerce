@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fetch JSON Image</title>
+</head>
+<body>
+  <h1>Product</h1>
+  <div id="product"></div>
+
+  <script>
+    fetch('data.json')
+      .then(response => response.json())
+      .then(data => {
+        const product = data[0];
+        document.getElementById('product').innerHTML = `
+          <img src="${product.img}" alt="${product.name}" width="200">
+          <h2>${product.name}</h2>
+          <p>Price: $${product.price}</p>
+        `;
+      })
+      .catch(error => console.error('Error loading JSON:', error));
+  </script>
+</body>
+</html>
