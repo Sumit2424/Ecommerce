@@ -1,0 +1,20 @@
+#body {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.move-card {
+  width: 200px;
+  height: 40px;
+  border-radius: 0; /* sharp edges */
+  border: 1px solid black; /* sharp rectangular border */
+  background-color: #f8f9fa;
+  
+}
+.move-card-justforyou {
+    width: 150px;
+    height: 40px;
+      border-radius: 0; /* sharp edges */
+      border: 1px solid black; /* sharp rectangular border */
+      background-color: #f8f9fa;
+}

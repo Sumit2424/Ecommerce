@@ -47,3 +47,10 @@
   font-weight: 600;
   padding: 10px 0;
 }
+.wishlist-btn i {
+  color: grey; /* default color */
+}
+
+.wishlist-btn.active i {
+  color: red; /* when active */
+}
