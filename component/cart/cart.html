@@ -19,27 +19,29 @@
     
   </div>
     <div id="cartBody">
-            <div class = "carttable">
-                <div class="container mt-4">
-                <table class="table table-bordered" id="cart-table">
-                    <thead>
-                    <tr>
-                        <th>Product</th>
-                        <th>Price</th>
-                        <th>Quantity</th>
-                        <th>Subtotal</th>
-                    </tr>
-                    </thead>
-                    <tbody id="cart-body">
-                    <!-- Cart items will be inserted here dynamically -->
-                    </tbody>
-                </table>
-                <div class="d-flex justify-content-between align-items-center">
-                    <button class="btn btn-rectangle" style="width: 180px; height: 56px; border: 1px solid #000000;">Return to Shop</button>
-                    <button class="btn btn-rectangle" style="width: 180px; height: 56px; border: 1px solid #000000;">Update Cart</button>
+            <div class="container mt-4">
+    <table class="table table-bordered" id="cart-table">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="cart-body">
+            <!-- Cart items will appear here -->
+        </tbody>
+    </table>
 
-                </div>
-            </div>
+    <div class="d-flex justify-content-between align-items-center">
+        <button class="btn btn-rectangle" style="width: 180px; height: 56px; border: 1px solid #000000;">Return to Shop</button>
+        <h5 id="cart-total">Total: $0</h5>
+        <button class="btn btn-rectangle" style="width: 180px; height: 56px; border: 1px solid #000000;">Update Cart</button>
+    </div>
+</div>
+
     </div>
     <div class = "carttotal"></div>
   </div>  
