@@ -1,8 +1,17 @@
+
 fetch("/component/reusecomponent/navbar/navbar.html")
-    .then(res => res.text())
-    .then(data => {
-      document.getElementById("navbar").innerHTML = data;
-    });
+  .then(res => res.text())
+  .then(html => {
+    const host = document.getElementById("navbar");
+    host.innerHTML = html;
+
+    
+    const user = JSON.parse(localStorage.getItem("user"));
+    if (user) {
+      host.querySelector(".wishlist")?.classList.remove("d-none");
+      host.querySelector(".cart")?.classList.remove("d-none");
+    }
+  });
 
 
 fetch("/component/reusecomponent/navbar/footer.html")
@@ -10,12 +19,12 @@ fetch("/component/reusecomponent/navbar/footer.html")
     .then(data => {
       document.getElementById("footer").innerHTML = data;
     }); 
-let products = []; // outer scope
+let products = []; 
 
 fetch('../../data.json')
   .then(res => res.json())
-  .then(data => { // rename to data
-    products = data; // save into outer variable
+  .then(data => { 
+    products = data; 
     const productGrid = document.getElementById('productGrid');
 
     data.forEach(product => {

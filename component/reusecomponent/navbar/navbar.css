@@ -17,7 +17,6 @@
   z-index: 2;
 }
 
-/* Search Input and Icon */
 .searchcontainer {
   position: relative;
   width: 250px;
@@ -39,12 +38,10 @@
   pointer-events: none;
 }
 
-/* Responsive Text for Topbar */
 .small-text {
   font-size: 13px;
 }
 
-/* Optional: Responsive Tweaks */
 @media (max-width: 768px) {
   .lowerbar {
     flex-direction: column;

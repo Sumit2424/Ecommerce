@@ -1,8 +1,18 @@
+
 fetch("/component/reusecomponent/navbar/navbar.html")
   .then(res => res.text())
-  .then(data => {
-    document.getElementById("navbar").innerHTML = data;
+  .then(html => {
+    const host = document.getElementById("navbar");
+    host.innerHTML = html;
+
+    // run AFTER injection
+    const user = JSON.parse(localStorage.getItem("user"));
+    if (user) {
+      host.querySelector(".wishlist")?.classList.remove("d-none");
+      host.querySelector(".cart")?.classList.remove("d-none");
+    }
   });
+
 
 fetch("/component/reusecomponent/navbar/footer.html")
   .then(res => res.text())

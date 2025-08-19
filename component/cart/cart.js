@@ -1,8 +1,15 @@
-// Load navbar and footer
+
 fetch("/component/reusecomponent/navbar/navbar.html")
   .then(res => res.text())
-  .then(data => {
-    document.getElementById("navbar").innerHTML = data;
+  .then(html => {
+    const host = document.getElementById("navbar");
+    host.innerHTML = html;
+
+    const user = JSON.parse(localStorage.getItem("user"));
+    if (user) {
+      host.querySelector(".wishlist")?.classList.remove("d-none");
+      host.querySelector(".cart")?.classList.remove("d-none");
+    }
   });
 
 fetch("/component/reusecomponent/navbar/footer.html")
@@ -11,20 +18,16 @@ fetch("/component/reusecomponent/navbar/footer.html")
     document.getElementById("footer").innerHTML = data;
   });
 
-// Get cart from localStorage
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-// Target elements
 const cartBody = document.getElementById("cart-body"); 
 const cartTotal = document.getElementById('cart-total');
 
-// Render the cart
 function rendercart() {
     cartBody.innerHTML = ""; 
     let total = 0;
 
     if(cart.length === 0) {
-        // Show "No items" message if cart is empty
         const tr = document.createElement("tr");
         tr.innerHTML = `<td colspan="5" class="text-center">No items in cart</td>`;
         cartBody.appendChild(tr);
@@ -62,9 +65,7 @@ cart.forEach(item => {
     }
 });
 
-// Save back to localStorage
 localStorage.setItem("cart", JSON.stringify(cart));
-// Event listener for quantity change
 cartBody.addEventListener("input", (e) => {
     if (e.target.classList.contains("quantity-input")) {
         const index = e.target.dataset.index;
@@ -83,7 +84,6 @@ cartBody.addEventListener("input", (e) => {
     }
 });
 
-// Event listener for remove button
 cartBody.addEventListener("click", (e) => {
     if (e.target.classList.contains("remove-btn")) {
         const index = e.target.dataset.index;
